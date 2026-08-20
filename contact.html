@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>お問い合わせ｜MOMOON JAPAN</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo.png" alt="MOMOON JAPAN">
+      </a>
+    </div>
+
+    <a href="index.html#items" class="header-link">
+      ITEMS
+    </a>
+
+  </header>
+
+
+  <main class="contact-page">
+
+    <section class="legal-header">
+
+      <p class="section-en">
+        CONTACT
+      </p>
+
+      <h1>
+        お問い合わせ
+      </h1>
+
+      <p>
+        商品・ご注文・配送についてのお問い合わせはこちらから。
+      </p>
+
+    </section>
+
+
+    <section class="contact-content">
+
+      <form class="contact-form">
+
+        <div class="form-group">
+          <label for="name">お名前</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="山田 花子"
+            required
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label for="email">メールアドレス</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label for="order-number">
+            注文番号
+            <span>任意</span>
+          </label>
+
+          <input
+            type="text"
+            id="order-number"
+            name="order-number"
+            placeholder="ご注文済みの場合はご入力ください"
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label for="category">お問い合わせ内容</label>
+
+          <select id="category" name="category" required>
+            <option value="">選択してください</option>
+            <option>商品について</option>
+            <option>配送について</option>
+            <option>注文について</option>
+            <option>返品・交換について</option>
+            <option>その他</option>
+          </select>
+        </div>
+
+
+        <div class="form-group">
+          <label for="message">お問い合わせ詳細</label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="8"
+            placeholder="お問い合わせ内容をご入力ください。"
+            required
+          ></textarea>
+        </div>
+
+
+        <label class="privacy-check">
+
+          <input type="checkbox" required>
+
+          <span>
+            <a href="privacy.html">
+              プライバシーポリシー
+            </a>
+            に同意する
+          </span>
+
+        </label>
+
+
+        <button type="submit" class="contact-submit">
+          送信する
+        </button>
+
+      </form>
+
+
+      <div class="contact-note">
+
+        <h2>お問い合わせについて</h2>
+
+        <p>
+          お問い合わせ内容を確認後、順次ご返信いたします。
+        </p>
+
+        <p>
+          商品の発送状況やご注文に関するお問い合わせの場合は、
+          注文番号を記載いただくとスムーズです。
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+
+    <div class="footer-logo">
+      MOMOON JAPAN
+    </div>
+
+    <div class="footer-links">
+
+      <a href="tokusho.html">
+        特定商取引法に基づく表記
+      </a>
+
+      <a href="privacy.html">
+        プライバシーポリシー
+      </a>
+
+      <a href="contact.html">
+        お問い合わせ
+      </a>
+
+    </div>
+
+    <p>
+      © MOMOON JAPAN
+    </p>
+
+  </footer>
+
+</body>
+</html>
